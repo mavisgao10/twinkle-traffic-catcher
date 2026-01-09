@@ -1,0 +1,8 @@
+{
+  "name": "Twinkle流量捕手",
+  "description": "面向短视频与小红书团队的专业内容分析与创作平台，集成产品库管理、全网爆款拆解、AI脚本生成及电商引流转化工具。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
